@@ -1,0 +1,63 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Yapay zeka modelleri
+*.pt
+*.h5
+*.onnx
+*.pth
+
+# Ogrenci ve biyometrik verileri
+student_embeddings.json
+ogrenciler/
+uploads/
+api_detected_faces/
+test_images/
+detected_faces/
+datasets/
+
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+
+# Laravel
+vendor/
+node_modules/
+backend-laravel/storage/app/
+backend-laravel/storage/logs/
+backend-laravel/public/storage
+backend-laravel/bootstrap/cache/*.php
+
+# Veritabani dosyalari
+*.sql
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# IDE ve sistem dosyalari
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
